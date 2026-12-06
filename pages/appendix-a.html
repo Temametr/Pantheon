@@ -1,0 +1,387 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="dark light"><title>A · Боевой справочник · Пантеон</title><link rel="icon" href="../assets/img/emblem.svg" type="image/svg+xml"><link rel="stylesheet" href="../assets/css/site.css"></head><body data-root="../"><a class="screen-reader skip" href="#main">Перейти к содержанию</a><header class="topbar"><button class="icon-btn menu-btn" id="menu" aria-label="Открыть меню" aria-expanded="false">☰</button><a class="brand" href="../index.html"><img class="sigil" src="../assets/img/emblem.svg" alt="">ПАНТЕОН<small>БАЗА ЗНАНИЙ</small></a><div class="top-spacer"></div><button class="search-trigger" id="search-open" aria-label="Поиск по книге">⌕ <span class="search-label">Поиск по книге</span><kbd>Ctrl K</kbd></button><button class="icon-btn" id="theme" aria-label="Переключить тему">☀</button></header><div class="backdrop"></div><div class="shell"><aside class="sidebar" aria-label="Разделы книги"><section class="navgroup"><h2>Навигация</h2><a href="../index.html">Обзор</a><a href="../heroes.html">Каталог героев · 20</a><a href="../world.html">Интерактивная карта</a><a href="../coverage.html">Проверка полноты</a></section><section class="navgroup"><h2>Введение</h2><a href="../pages/intro.html">Начало книги</a><a href="../pages/rules.html">Статус и приоритет правил</a></section><section class="navgroup"><h2>Концепция</h2><a href="../pages/ch-01.html">1. Игровой канон</a><a href="../pages/ch-02.html">2. Мир и перемещение</a><a href="../pages/ch-03.html">3. Объективы и Влияние</a><a href="../pages/ch-04.html">4. Герои и экономика</a><a href="../pages/ch-05.html">5. ИИ Повелителей</a><a href="../pages/ch-06.html">6. Туман, искусство, UI</a><a href="../pages/ch-07.html">7. Реализация в Godot</a><a href="../pages/ch-08.html">8. Производство и проверка</a></section><section class="navgroup"><h2>Герои и способности</h2><a href="../pages/appendix-a.html" class="active" aria-current="page">A · Боевой справочник</a><a href="../pages/angels-intro.html">Ангелы · общие правила</a><a href="../pages/angels-synergy.html">Синергии Ангелов</a><a href="../pages/demons-intro.html">Демоны · общие правила</a><a href="../pages/demons-synergy.html">Синергии Демонов</a><a href="../pages/factions.html">Сравнение фракций</a><a href="../pages/animations.html">Анимации 60 действий</a><a href="../pages/appendix-c.html">C · Общие правила</a><details><summary>Ангелы · 10</summary><a href="../pages/hero-taron.html">Тарон, Щит Рассвета</a><a href="../pages/hero-kael.html">Каэль, Клинок Зари</a><a href="../pages/hero-lyris.html">Лирис, Око Суда</a><a href="../pages/hero-seraphina.html">Серафина, Голос Милости</a><a href="../pages/hero-ilarion.html">Иларион, Вестник Ветра</a><a href="../pages/hero-aurel.html">Аурел, Каменный Завет</a><a href="../pages/hero-elion.html">Элион, Певец клинков</a><a href="../pages/hero-selena.html">Селена, Лунная Стрела</a><a href="../pages/hero-miriel.html">Мириэль, Сад Милосердия</a><a href="../pages/hero-oriel.html">Ориэль, Странник Грани</a></details><details><summary>Демоны · 10</summary><a href="../pages/hero-grokh.html">Грокх Пепельный</a><a href="../pages/hero-varkhan.html">Вархан, Рваный Клинок</a><a href="../pages/hero-nox.html">Нокс Шептун</a><a href="../pages/hero-morzara.html">Мор&#x27;Зара, Жрица Плоти</a><a href="../pages/hero-skreit.html">Скрейт, Гончий Крик</a><a href="../pages/hero-dargan.html">Дарган, Обсидиановый Трон</a><a href="../pages/hero-raxis.html">Раксис, Красный Палач</a><a href="../pages/hero-velkor.html">Велкор, Пепельный Стрелок</a><a href="../pages/hero-nimera.html">Нимера, Прядильщица Теней</a><a href="../pages/hero-haris.html">Харис, Шаг Бездны</a></details></section><section class="navgroup"><h2>Контент</h2><a href="../pages/appendix-b.html">B · Реплики</a></section><section class="navgroup"><h2>Норматив реализации</h2><a href="../pages/part-ii.html">Часть II · Норматив</a><a href="../pages/ch-09.html">9. Боевая симуляция</a><a href="../pages/ch-10.html">10. Решатель Повелителей</a><a href="../pages/ch-11.html">11. Директивы и справедливость</a><a href="../pages/ch-12.html">12. NPC, лагеря и боты</a><a href="../pages/ch-13.html">13. План мира</a><a href="../pages/ch-14.html">14. Интерфейс и сценарии</a><a href="../pages/ch-15.html">15. Сеть и архитектура</a><a href="../pages/ch-16.html">16. Художественные бюджеты</a><a href="../pages/ch-17.html">17. Локализация и звук</a><a href="../pages/ch-18.html">18. QA и приёмка</a><a href="../pages/ch-19.html">19. Выпуск</a></section><section class="navgroup"><h2>Контракты и приёмка</h2><a href="../pages/part-iii.html">Часть III · Контракты</a><a href="../pages/ch-20.html">20. Боевое исполнение</a><a href="../pages/ch-21.html">21. Сценарии Повелителей</a><a href="../pages/ch-22.html">22. Сетевой протокол</a><a href="../pages/ch-23.html">23. Макеты и сценарии</a><a href="../pages/ch-24.html">24. Расширенная приёмка</a></section></aside><main class="main" id="main"><div class="breadcrumb"><a href="../index.html">Обзор</a><span>/</span><span>Герои и способности</span><span>/</span><span>A · Боевой справочник</span></div><div class="doc-layout"><article class="doc"><div class="doc-meta"><span class="chip">Строки оригинала 365–504</span><a class="chip" href="../content/11-appendix-a.md">Markdown ↓</a><button class="chip" onclick="window.print()">Печать</button></div><h1 id="heading-1">Приложение A. Боевой справочник и паспорта героев</h1>
+<p id="block-1">Приложение A содержит общие боевые правила, десять паспортов героев и анимационный справочник. Ещё десять паспортов находятся в приложении C. Все двадцать героев составляют единый игровой ростер. Все параметры стартовые и требуют проверки в игре.</p>
+<h3 id="s-0">0. Правила героев (справочник разработчика)</h3>
+<p id="block-2">Этот раздел общий для обеих фракций. Все числа — стартовые значения баланса; их надо хранить в каноническом JSON и ресурсах Godot Resource и править без перекомпиляции.</p>
+<h4 id="s-0-1">0.1. Единицы и формулы</h4>
+<ul id="block-3">
+<li><p>Расстояния в метрах, время в секундах, урон, лечение и щиты в единицах (ед.). Тик симуляции хоста — 30 Гц.</p>
+</li>
+<li><p><strong>Урон</strong> = базовый урон × (1 + сумма бонусов урона) × (1 − сопротивление цели). Бонусы урона (ступень, метка, Безумие) складываются, а не перемножаются. Сопротивление цели не выше 60%.</p>
+</li>
+<li><p><strong>Лечение и щиты</strong> растут от ступени так же, как урон. Ослабляет лечение только «Ожог лечения» (−40%).</p>
+</li>
+<li><p>Суммарное снижение перезарядок не больше 30%. Ультимейты стоят ресурс, перезарядки у них нет.</p>
+</li>
+<li><p>Критических ударов и разброса нет. Глобальные Знамения — отдельные публичные события (раздел 6).</p>
+</li>
+<li><p><strong>Регенерация:</strong> вне боя (5 секунд без урона) +2% максимального здоровья в секунду, на своей базе +10% в секунду.</p>
+</li>
+<li><p><strong>Перекат (у всех):</strong> 0,25 с неуязвимости, дистанция 4,5 м, перезарядка 4 с. Прыжок до 1,2 м.</p>
+</li>
+</ul>
+<h4 id="s-0-2">0.2. Шаблоны ролей</h4>
+<p id="block-4">Хитбокс и характеристики зависят только от роли, а не от 3D-модели: любую готовую модель подгоняют под капсулу роли. Это гарантирует честность боя.</p>
+<div aria-label="Таблица 1" class="table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr id="block-5">
+<th>Роль</th>
+<th>Здоровье</th>
+<th>Скорость, м/с</th>
+<th>Сопротивление</th>
+<th>Хитбокс (высота × радиус), м</th>
+<th>Основная атака (ЛКМ)</th>
+</tr>
+</thead>
+<tbody>
+<tr id="block-6">
+<td>Авангард</td>
+<td>1450</td>
+<td>5,0</td>
+<td>20%</td>
+<td>2,3 × 0,55</td>
+<td>Ближний бой</td>
+</tr>
+<tr id="block-7">
+<td>Дуэлянт</td>
+<td>1000</td>
+<td>5,8</td>
+<td>10%</td>
+<td>1,9 × 0,45</td>
+<td>Ближний бой</td>
+</tr>
+<tr id="block-8">
+<td>Каратель</td>
+<td>700</td>
+<td>5,6</td>
+<td>0%</td>
+<td>1,85 × 0,40</td>
+<td>Дальний (физический снаряд)</td>
+</tr>
+<tr id="block-9">
+<td>Хранитель</td>
+<td>850</td>
+<td>5,5</td>
+<td>5%</td>
+<td>1,8 × 0,45</td>
+<td>Магический (луч или снаряд)</td>
+</tr>
+<tr id="block-10">
+<td>Тактик-Роумер</td>
+<td>780</td>
+<td>6,6</td>
+<td>0%</td>
+<td>1,8 × 0,40</td>
+<td>Ближний бой</td>
+</tr>
+</tbody>
+</table></div>
+<p id="block-11">У героев одной роли близкий бюджет ЛКМ; конкретные эффекты и траектории различаются.</p>
+<h4 id="s-0-3">0.3. Уровни и ступени</h4>
+<p id="block-12">Пятнадцать уровней: пороги XP 0/45/95/150/215/285/365/455/555/665/785/915/1055/1205/1365. Ступени I–V на L1/4/7/11/15. Универсальные множители HP/эффекта из таблицы уровней раздела 4; на рубежах HP +0/6/12/18/25%, эффект +0/5/10/15/20%. R стоит 100 до L11, затем 90. На L15 форма на 20 с после R, индивидуальна. Не привязывать ступень к минуте матча. Индивидуальные улучшения ниже применяются один раз к базовым параметрам, затем универсальный рост; итоговые таблицы — иллюстрация, не дополнительное усиление. F CD90 в каждом режиме, открывается подтверждённым участием в успешных D01/D02/D05/D06/D12.</p>
+<h4 id="s-0-4">0.4. Ресурсы</h4>
+<ul id="block-13">
+<li><p><strong>Вера (Ангелы), 0–100.</strong> Старт матча 30, не убывает. +1 за каждые 25 ед. лечения, щита или блока в пользу союзников; +1 за каждые 60 ед. урона по врагам; +8 за спасение (союзник с здоровьем ниже 30% получил лечение, щит или блок); +5 только по правилам директив раздела 11.</p>
+</li>
+<li><p><strong>Ярость (Демоны), 0–100.</strong> Старт матча 30, после 5 секунд без боя убывает на 3 в секунду. +1 за каждые 75 ед. нанесённого урона; +1 за каждые 100 ед. полученного; +10 за убийство героя; +5 только по правилам директив раздела 11. При значении выше 70 включается «Кровавое безумие»: +15% урона, −15% сопротивления.</p>
+</li>
+<li><p><strong>Цель по темпу:</strong> ультимейт доступен в среднем раз в 70–90 секунд у Ангелов и 60–80 секунд у Демонов (у демонов ресурс убывает и наказывает за ошибки). Проверять ночными прогонами «бот против бота».</p>
+</li>
+</ul>
+<h4 id="s-0-5">0.5. Статусы</h4>
+<div aria-label="Таблица 2" class="table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr id="block-14">
+<th>Статус</th>
+<th>Эффект</th>
+<th>Правила стакинга и лимиты</th>
+</tr>
+</thead>
+<tbody>
+<tr id="block-15">
+<td>Замедление</td>
+<td>−X% скорости</td>
+<td>Берётся сильнейшее, не суммируется; скорость не ниже 40% базовой</td>
+</tr>
+<tr id="block-16">
+<td>Корень</td>
+<td>Нельзя двигаться, способности доступны</td>
+<td>Повтор в течение 5 с на 50% короче</td>
+</tr>
+<tr id="block-17">
+<td>Оглушение</td>
+<td>Нет действий</td>
+<td>Максимум 2,0 с (парирование 0,8 с); после снятия 1,5 с иммунитета к оглушению и корню</td>
+</tr>
+<tr id="block-18">
+<td>Подавление</td>
+<td>Способности запрещены (ЛКМ работает)</td>
+<td>Как у оглушения; максимум 1,5 с</td>
+</tr>
+<tr id="block-19">
+<td>Отбрасывание</td>
+<td>Смещение на X м, прерывает заряд</td>
+<td>Герои с «Якорем Строя» и в «Гневе Горы» иммунны</td>
+</tr>
+<tr id="block-20">
+<td>Горение</td>
+<td>Y урона в секунду</td>
+<td>Длительность обновляется, интенсивность не складывается</td>
+</tr>
+<tr id="block-21">
+<td>Барьер</td>
+<td>Поглощает урон до исчерпания</td>
+<td>Разные щиты складываются, но не больше 300 суммарно на герое</td>
+</tr>
+<tr id="block-22">
+<td>Невидимость</td>
+<td>Нельзя взять в цель; виден в 3 м</td>
+<td>Отменяется атакой, способностью или уроном</td>
+</tr>
+<tr id="block-23">
+<td>Метка</td>
+<td>+X% урона от источника метки</td>
+<td>Сильнейшая метка перекрывает остальные</td>
+</tr>
+<tr id="block-24">
+<td>Вампиризм</td>
+<td>Возвращает X% нанесённого урона</td>
+<td>Здоровье не выше максимума</td>
+</tr>
+<tr id="block-25">
+<td>Ожог лечения</td>
+<td>−40% получаемого лечения</td>
+<td>Не складывается</td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="s-0-6">0.6. Бюджет баланса</h4>
+<p id="block-26">У каждой пары героев одной роли сумма «баланс-очков» (шкала 0–10 по категориям) совпадает. Различия в стиле компенсируются: чем выше урон, тем ниже выживаемость или польза для команды.</p>
+<div aria-label="Таблица 3" class="table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr id="block-27">
+<th>Роль</th>
+<th>Герой</th>
+<th>Урон</th>
+<th>Выжив.</th>
+<th>Контроль</th>
+<th>Мобильн.</th>
+<th>Команда</th>
+<th>Сумма</th>
+</tr>
+</thead>
+<tbody>
+<tr id="block-28">
+<td>Авангард</td>
+<td>Тарон</td>
+<td>5</td>
+<td>9</td>
+<td>5</td>
+<td>3</td>
+<td>8</td>
+<td>30</td>
+</tr>
+<tr id="block-29">
+<td>Авангард</td>
+<td>Грокх</td>
+<td>7</td>
+<td>8</td>
+<td>6</td>
+<td>3</td>
+<td>6</td>
+<td>30</td>
+</tr>
+<tr id="block-30">
+<td>Дуэлянт</td>
+<td>Каэль</td>
+<td>7</td>
+<td>5</td>
+<td>4</td>
+<td>8</td>
+<td>5</td>
+<td>29</td>
+</tr>
+<tr id="block-31">
+<td>Дуэлянт</td>
+<td>Вархан</td>
+<td>8</td>
+<td>6</td>
+<td>3</td>
+<td>6</td>
+<td>6</td>
+<td>29</td>
+</tr>
+<tr id="block-32">
+<td>Каратель</td>
+<td>Лирис</td>
+<td>8</td>
+<td>3</td>
+<td>5</td>
+<td>4</td>
+<td>7</td>
+<td>27</td>
+</tr>
+<tr id="block-33">
+<td>Каратель</td>
+<td>Нокс</td>
+<td>9</td>
+<td>4</td>
+<td>3</td>
+<td>6</td>
+<td>5</td>
+<td>27</td>
+</tr>
+<tr id="block-34">
+<td>Хранитель</td>
+<td>Серафина</td>
+<td>3</td>
+<td>5</td>
+<td>3</td>
+<td>3</td>
+<td>10</td>
+<td>24</td>
+</tr>
+<tr id="block-35">
+<td>Хранитель</td>
+<td>Мор'Зара</td>
+<td>5</td>
+<td>4</td>
+<td>3</td>
+<td>3</td>
+<td>9</td>
+<td>24</td>
+</tr>
+<tr id="block-36">
+<td>Роумер</td>
+<td>Иларион</td>
+<td>6</td>
+<td>5</td>
+<td>3</td>
+<td>10</td>
+<td>5</td>
+<td>29</td>
+</tr>
+<tr id="block-37">
+<td>Роумер</td>
+<td>Скрейт</td>
+<td>7</td>
+<td>4</td>
+<td>5</td>
+<td>8</td>
+<td>5</td>
+<td>29</td>
+</tr>
+</tbody>
+</table></div>
+<p id="block-38">Эталонные метрики на ступени I (допуск: ±5% по здоровью и скорости, ±10% по урону — дальше настраиваем статистикой):</p>
+<div aria-label="Таблица 4" class="table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr id="block-39">
+<th>Герой</th>
+<th>Устойчивый урон ЛКМ, ед./с</th>
+<th>Пик урона за 4 с (без R и F)</th>
+<th>Лечение за 4 с (для Хранителей)</th>
+</tr>
+</thead>
+<tbody>
+<tr id="block-40">
+<td>Тарон</td>
+<td>162</td>
+<td>около 690</td>
+<td>—</td>
+</tr>
+<tr id="block-41">
+<td>Грокх</td>
+<td>150 (165 с зарядом)</td>
+<td>около 740</td>
+<td>—</td>
+</tr>
+<tr id="block-42">
+<td>Каэль</td>
+<td>около 145</td>
+<td>около 820</td>
+<td>—</td>
+</tr>
+<tr id="block-43">
+<td>Вархан</td>
+<td>169</td>
+<td>около 760</td>
+<td>—</td>
+</tr>
+<tr id="block-44">
+<td>Лирис</td>
+<td>176</td>
+<td>около 765</td>
+<td>—</td>
+</tr>
+<tr id="block-45">
+<td>Нокс</td>
+<td>176</td>
+<td>около 810 (с меткой)</td>
+<td>—</td>
+</tr>
+<tr id="block-46">
+<td>Серафина</td>
+<td>45 (луч по врагу)</td>
+<td>—</td>
+<td>около 560</td>
+</tr>
+<tr id="block-47">
+<td>Мор'Зара</td>
+<td>92</td>
+<td>—</td>
+<td>около 575 (теряет около 200 здоровья)</td>
+</tr>
+<tr id="block-48">
+<td>Иларион</td>
+<td>150</td>
+<td>около 765</td>
+<td>—</td>
+</tr>
+<tr id="block-49">
+<td>Скрейт</td>
+<td>150</td>
+<td>около 740</td>
+<td>—</td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="s-0-7">0.7. Паспорт способности (формат данных)</h4>
+<p id="block-50">Каждая способность описывается одним ресурсом с одними и теми же полями, чтобы баланс правился таблицей, а не кодом.</p>
+<pre id="block-51"><code>{
+  "id": "taron.lmb",
+  "hero": "taron",
+  "slot": "lmb",
+  "type": "melee_combo",
+  "cost": { "resource": null, "amount": 0 },
+  "cooldown": 0.0,
+  "hits": [
+    { "damage": 85, "range": 2.6, "arc": 100, "windup": 0.45 },
+    { "damage": 85, "range": 2.6, "arc": 100, "windup": 0.45 },
+    { "damage": 130, "range": 2.6, "arc": 100, "windup": 0.55, "knockback": 2.0 }
+  ],
+  "steps": { "2": {}, "3": {}, "4": {}, "5": {} }
+}
+
+</code></pre>
+<h4 id="s-0-8">0.8. Порядок реализации героя (чек-лист)</h4>
+<ol id="block-52">
+<li><p>Создать сцену героя по шаблону роли: капсула, камера, <code>InputProvider</code>, ресурс (Вера или Ярость).</p>
+</li>
+<li><p>Завести ресурсы <code>Ability</code> и <code>Upgrade</code> по карточке героя, ступени записать в блок <code>steps</code>.</p>
+</li>
+<li><p>Реализовать ЛКМ и проверить на манекене: устойчивый урон должен совпасть с таблицей.</p>
+</li>
+<li><p>Добавить ПКМ, Q и E; проверить перезарядки и значения.</p>
+</li>
+<li><p>Подключить ресурс и ультимейт R; проверить цену (100, со ступени IV — 90).</p>
+</li>
+<li><p>Добавить Дар F: открывается после выполненной директивы, затем перезарядка 90 секунд во всех режимах.</p>
+</li>
+<li><p>В «Лаборатории» сделать кнопки «выдать ступень I–V» и сверить значения с таблицей «Прокачка по ступеням».</p>
+</li>
+<li><p>Написать правила бота по роли (раздел 5).</p>
+</li>
+<li><p>Прогнать ночной матч «бот против бота» против зеркального героя и записать результат в журнал баланса.</p>
+</li>
+</ol>
+<nav class="page-nav"><a href="../pages/ch-08.html">← 8. Производство и проверка</a><a href="../pages/angels-intro.html">Ангелы · общие правила →</a></nav></article><nav class="toc" aria-label="Оглавление страницы"><h2>На этой странице</h2><a href="#s-0" class="indent">0. Правила героев (справочник разработчика)</a><a href="#s-0-1" class="indent">0.1. Единицы и формулы</a><a href="#s-0-2" class="indent">0.2. Шаблоны ролей</a><a href="#s-0-3" class="indent">0.3. Уровни и ступени</a><a href="#s-0-4" class="indent">0.4. Ресурсы</a><a href="#s-0-5" class="indent">0.5. Статусы</a><a href="#s-0-6" class="indent">0.6. Бюджет баланса</a><a href="#s-0-7" class="indent">0.7. Паспорт способности (формат данных)</a><a href="#s-0-8" class="indent">0.8. Порядок реализации героя (чек-лист)</a></nav></div><footer class="footer">Пантеон: Воля Повелителей · профиль pantheon-1.0 · <a href="../source/master-book.md">Исходная книга</a> · <a href="../coverage.html">Проверка полноты</a></footer></main></div><dialog class="search-dialog" id="search-dialog" aria-label="Поиск"><div class="search-head"><input id="global-query" type="search" aria-label="Поиск по всей книге" placeholder="Герой, правило, способность, ID…" autocomplete="off"><button id="search-close" aria-label="Закрыть">✕</button></div><div id="search-results" class="search-results" aria-live="polite"></div></dialog><script src="../assets/js/search-index.js"></script><script src="../assets/js/map-data.js"></script><script src="../assets/js/site.js"></script></body></html>

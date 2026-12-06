@@ -1,0 +1,232 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="dark light"><title>7. Реализация в Godot · Пантеон</title><link rel="icon" href="../assets/img/emblem.svg" type="image/svg+xml"><link rel="stylesheet" href="../assets/css/site.css"></head><body data-root="../"><a class="screen-reader skip" href="#main">Перейти к содержанию</a><header class="topbar"><button class="icon-btn menu-btn" id="menu" aria-label="Открыть меню" aria-expanded="false">☰</button><a class="brand" href="../index.html"><img class="sigil" src="../assets/img/emblem.svg" alt="">ПАНТЕОН<small>БАЗА ЗНАНИЙ</small></a><div class="top-spacer"></div><button class="search-trigger" id="search-open" aria-label="Поиск по книге">⌕ <span class="search-label">Поиск по книге</span><kbd>Ctrl K</kbd></button><button class="icon-btn" id="theme" aria-label="Переключить тему">☀</button></header><div class="backdrop"></div><div class="shell"><aside class="sidebar" aria-label="Разделы книги"><section class="navgroup"><h2>Навигация</h2><a href="../index.html">Обзор</a><a href="../heroes.html">Каталог героев · 20</a><a href="../world.html">Интерактивная карта</a><a href="../coverage.html">Проверка полноты</a></section><section class="navgroup"><h2>Введение</h2><a href="../pages/intro.html">Начало книги</a><a href="../pages/rules.html">Статус и приоритет правил</a></section><section class="navgroup"><h2>Концепция</h2><a href="../pages/ch-01.html">1. Игровой канон</a><a href="../pages/ch-02.html">2. Мир и перемещение</a><a href="../pages/ch-03.html">3. Объективы и Влияние</a><a href="../pages/ch-04.html">4. Герои и экономика</a><a href="../pages/ch-05.html">5. ИИ Повелителей</a><a href="../pages/ch-06.html">6. Туман, искусство, UI</a><a href="../pages/ch-07.html" class="active" aria-current="page">7. Реализация в Godot</a><a href="../pages/ch-08.html">8. Производство и проверка</a></section><section class="navgroup"><h2>Герои и способности</h2><a href="../pages/appendix-a.html">A · Боевой справочник</a><a href="../pages/angels-intro.html">Ангелы · общие правила</a><a href="../pages/angels-synergy.html">Синергии Ангелов</a><a href="../pages/demons-intro.html">Демоны · общие правила</a><a href="../pages/demons-synergy.html">Синергии Демонов</a><a href="../pages/factions.html">Сравнение фракций</a><a href="../pages/animations.html">Анимации 60 действий</a><a href="../pages/appendix-c.html">C · Общие правила</a><details><summary>Ангелы · 10</summary><a href="../pages/hero-taron.html">Тарон, Щит Рассвета</a><a href="../pages/hero-kael.html">Каэль, Клинок Зари</a><a href="../pages/hero-lyris.html">Лирис, Око Суда</a><a href="../pages/hero-seraphina.html">Серафина, Голос Милости</a><a href="../pages/hero-ilarion.html">Иларион, Вестник Ветра</a><a href="../pages/hero-aurel.html">Аурел, Каменный Завет</a><a href="../pages/hero-elion.html">Элион, Певец клинков</a><a href="../pages/hero-selena.html">Селена, Лунная Стрела</a><a href="../pages/hero-miriel.html">Мириэль, Сад Милосердия</a><a href="../pages/hero-oriel.html">Ориэль, Странник Грани</a></details><details><summary>Демоны · 10</summary><a href="../pages/hero-grokh.html">Грокх Пепельный</a><a href="../pages/hero-varkhan.html">Вархан, Рваный Клинок</a><a href="../pages/hero-nox.html">Нокс Шептун</a><a href="../pages/hero-morzara.html">Мор&#x27;Зара, Жрица Плоти</a><a href="../pages/hero-skreit.html">Скрейт, Гончий Крик</a><a href="../pages/hero-dargan.html">Дарган, Обсидиановый Трон</a><a href="../pages/hero-raxis.html">Раксис, Красный Палач</a><a href="../pages/hero-velkor.html">Велкор, Пепельный Стрелок</a><a href="../pages/hero-nimera.html">Нимера, Прядильщица Теней</a><a href="../pages/hero-haris.html">Харис, Шаг Бездны</a></details></section><section class="navgroup"><h2>Контент</h2><a href="../pages/appendix-b.html">B · Реплики</a></section><section class="navgroup"><h2>Норматив реализации</h2><a href="../pages/part-ii.html">Часть II · Норматив</a><a href="../pages/ch-09.html">9. Боевая симуляция</a><a href="../pages/ch-10.html">10. Решатель Повелителей</a><a href="../pages/ch-11.html">11. Директивы и справедливость</a><a href="../pages/ch-12.html">12. NPC, лагеря и боты</a><a href="../pages/ch-13.html">13. План мира</a><a href="../pages/ch-14.html">14. Интерфейс и сценарии</a><a href="../pages/ch-15.html">15. Сеть и архитектура</a><a href="../pages/ch-16.html">16. Художественные бюджеты</a><a href="../pages/ch-17.html">17. Локализация и звук</a><a href="../pages/ch-18.html">18. QA и приёмка</a><a href="../pages/ch-19.html">19. Выпуск</a></section><section class="navgroup"><h2>Контракты и приёмка</h2><a href="../pages/part-iii.html">Часть III · Контракты</a><a href="../pages/ch-20.html">20. Боевое исполнение</a><a href="../pages/ch-21.html">21. Сценарии Повелителей</a><a href="../pages/ch-22.html">22. Сетевой протокол</a><a href="../pages/ch-23.html">23. Макеты и сценарии</a><a href="../pages/ch-24.html">24. Расширенная приёмка</a></section></aside><main class="main" id="main"><div class="breadcrumb"><a href="../index.html">Обзор</a><span>/</span><span>Концепция</span><span>/</span><span>7. Реализация в Godot</span></div><div class="doc-layout"><article class="doc"><div class="doc-meta"><span class="chip">Строки оригинала 259–341</span><a class="chip" href="../content/09-ch-07.md">Markdown ↓</a><button class="chip" onclick="window.print()">Печать</button></div><h1 id="s-7">7. Реализация в Godot 4</h1>
+<p id="block-1">Стартовая фиксированная версия — Godot 4.7.2 stable, стандартная сборка, типизированный GDScript, Forward+ для Windows PC. Terrain3D 1.1.0 stable. Проверка запуска и фиксация хэшей в G0 обязательны; изменение версии зависимостей только с проверкой совместимости. Steam — канал выпуска; отдельный проверяемый транспорт/интеграция позднее. Масштаб 0,5625 км² с центром в начале координат не требует double-precision сборки.</p>
+<div aria-label="Таблица 1" class="table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr id="block-2">
+<th>Система</th>
+<th>Реализация</th>
+</tr>
+</thead>
+<tbody>
+<tr id="block-3">
+<td>Герой</td>
+<td>CharacterBody3D, CollisionShape3D, SpringArm3D, Camera3D, AnimationTree, InputMap</td>
+</tr>
+<tr id="block-4">
+<td>Умения</td>
+<td>Resource/.tres или валидируемый JSON, AbilitySystem, таймеры серверной симуляции</td>
+</tr>
+<tr id="block-5">
+<td>Объективы</td>
+<td>Area3D для кандидатов присутствия, серверная проверка, state machines</td>
+</tr>
+<tr id="block-6">
+<td>Разбойники и боты</td>
+<td>NavigationAgent3D, NavigationRegion3D, навигационная сетка по секторам</td>
+</tr>
+<tr id="block-7">
+<td>Мир</td>
+<td>Node3D, чанки 75×75 м как старт (10×10, 100 секторов); heightmap через Terrain3D 1.1.0; GLB для отдельных объектов; предварительный bake навигации и коллизий</td>
+</tr>
+<tr id="block-8">
+<td>Растительность</td>
+<td>MultiMeshInstance3D по секторам и видам, LOD, дистанции видимости, occlusion culling по измерениям; отдельные стабильные коллизии и LOS-препятствия крупных деревьев</td>
+</tr>
+<tr id="block-9">
+<td>Окружение</td>
+<td>WorldEnvironment, DirectionalLight3D, единый Sky с направленной палитрой трёх областей, локальные световые эффекты Фонтана и лавы, FogVolume/частицы с пресетами качества; плавные переходы без изменения игровых радиусов обзора</td>
+</tr>
+<tr id="block-10">
+<td>Сеть</td>
+<td>MultiplayerAPI, ENetMultiplayerPeer для LAN/IP, авторитетный сервер, RPC с проверкой sender/ownership</td>
+</tr>
+<tr id="block-11">
+<td>Видимость</td>
+<td>Серверные team snapshots, фильтр появления и репликации; не синхронизировать весь мир клиентам</td>
+</tr>
+<tr id="block-12">
+<td>UI</td>
+<td>Control, CanvasLayer, Theme, TranslationServer</td>
+</tr>
+<tr id="block-13">
+<td>Сервер</td>
+<td>Отдельный dedicated export / --headless, без клиентских визуальных ресурсов где возможно</td>
+</tr>
+</tbody>
+</table></div>
+<p id="block-14">Проект: <code>scenes/{world,heroes,npcs,objectives,ui}</code>, <code>scripts/{match,combat,ai,net,vision,progression}</code>, <code>data/{heroes,abilities,rules,world,localization}</code>, <code>tests/</code>. <code>MatchRules</code>, <code>LordRules</code>, <code>HeroDefinition</code>, <code>AbilityDefinition</code>, <code>CampSpawnCatalog</code> — единый источник параметров. Режимы используют общий набор боевых правил. Сервер 30 Гц игровая логика, физический тик и snapshots настраивать отдельно, локальный ввод/предсказание и интерполяция; надёжные события с ID, снапшоты без принятия клиентского урона. Порядок тика: сроки → движение/видимость → бой/смерть → объективы/дары → нетто-Влияние/победа → Воля/XP/директивы → реплики/снимки. Финальный тик закрывает матч, после него не создавать игровые события. Для Фонтана граница окна обрабатывает накопленный предыдущий интервал, не принимает новый контроль после дедлайна.</p>
+<h3 id="s-7-1">7.1. Полная карта с первого этапа</h3>
+<p id="block-15">Единственная производственная карта создаётся сразу в размере 750 × 750 м. Первичный greybox — начальный слой именно этой карты, а не отдельная демонстрационная локация. С первого этапа определить границы, высоты, биомы, постоянные идентификаторы объектов, сектора 75 × 75 м, проходы, коллизии, навигацию и точки интереса. Художественное наполнение наращивать в тех же сценах и ресурсах, проверяя их непосредственно в полном мире. Не создавать отдельные тестовые карты, которые затем придётся переносить или выбрасывать; профилировать контрольные маршруты и наиболее тяжёлые участки внутри производственной карты. Сектора — техническое деление, не видимые границы и не отдельные игровые арены.</p>
+<p id="block-16">Структура мира: корневая сцена World с неизменными координатами; слои ландшафта, навигации и серверных препятствий; секторные сцены декоративной геометрии, растительности, локальных эффектов и звука; отдельные сцены баз, Фонтана, Разлома, святилищ и лагерей. Не генерировать рельеф при каждом матче: меняются только лагеря по существующим правилам. Все важные мировые объекты используют стабильные ID. Сетевой контракт, серверная симуляция и клиентская визуализация разделены с начала разработки, даже до подключения второго игрока.</p>
+<h3 id="s-7-2">7.2. Графический стек и источники ресурсов</h3>
+<div aria-label="Таблица 2" class="table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr id="block-17">
+<th>Инструмент / ресурс</th>
+<th>Назначение</th>
+<th>Ссылка</th>
+</tr>
+</thead>
+<tbody>
+<tr id="block-18">
+<td>Godot 4, Forward+</td>
+<td>Рендеринг и игровая логика</td>
+<td><a href="https://godotengine.org/">https://godotengine.org/</a></td>
+</tr>
+<tr id="block-19">
+<td>Terrain3D</td>
+<td>Ландшафт, слои материалов, размещение растительности</td>
+<td><a href="https://github.com/TokisanGames/Terrain3D">https://github.com/TokisanGames/Terrain3D</a></td>
+</tr>
+<tr id="block-20">
+<td>Godot Shaders</td>
+<td>Шейдеры воды, лавы, ветра, магии и других эффектов</td>
+<td><a href="https://godotshaders.com/">https://godotshaders.com/</a></td>
+</tr>
+<tr id="block-21">
+<td>Godot Asset Library</td>
+<td>Аддоны и примеры</td>
+<td><a href="https://godotengine.org/asset-library/asset">https://godotengine.org/asset-library/asset</a></td>
+</tr>
+<tr id="block-22">
+<td>Poly Haven</td>
+<td>PBR, HDRI, фотосканированные модели</td>
+<td><a href="https://polyhaven.com/">https://polyhaven.com/</a></td>
+</tr>
+<tr id="block-23">
+<td>ambientCG</td>
+<td>PBR-материалы окружения</td>
+<td><a href="https://ambientcg.com/">https://ambientcg.com/</a></td>
+</tr>
+<tr id="block-24">
+<td>Fab</td>
+<td>Модели, растительность, материалы; проверка формата и лицензии</td>
+<td><a href="https://www.fab.com/">https://www.fab.com/</a></td>
+</tr>
+<tr id="block-25">
+<td>Blender</td>
+<td>Подготовка GLB/glTF, UV, риги, LOD и анимации</td>
+<td><a href="https://www.blender.org/">https://www.blender.org/</a></td>
+</tr>
+<tr id="block-26">
+<td>Mixamo</td>
+<td>Базовые гуманоидные анимации и риг</td>
+<td><a href="https://www.mixamo.com/">https://www.mixamo.com/</a></td>
+</tr>
+<tr id="block-27">
+<td>ActorCore</td>
+<td>Дополнительные motion capture клипы</td>
+<td><a href="https://actorcore.reallusion.com/">https://actorcore.reallusion.com/</a></td>
+</tr>
+<tr id="block-28">
+<td>Cascadeur</td>
+<td>Авторские боевые анимации и позирование</td>
+<td><a href="https://cascadeur.com/">https://cascadeur.com/</a></td>
+</tr>
+</tbody>
+</table></div>
+<p id="block-29">Это рекомендуемые источники, а не уже установленные зависимости. На G0 подтвердить зафиксированные версии и хэши, и отдельно зафиксировать версии прочих аддонов. Проверять ресурс в Forward+, коммерческую лицензию, право модификации, формат, стоимость и производительность до включения в проект. Вести реестр исходных URL, авторов, лицензий, версий и локальных файлов; не распространять исходные ассеты вопреки условиям. Сторонний шейдер адаптировать к проекту, не включать автоматически все его эффекты. Хранить переиспользуемые материалы и эффекты отдельно (<code>assets/{models,textures,materials,shaders,animations,vfx,audio}</code>), не дублировать ресурсы по секторам без необходимости.</p>
+<h3 id="s-7-3">7.3. Освещение, биомы и эффекты</h3>
+<p id="block-30"><code>WorldEnvironment</code> и <code>DirectionalLight3D</code> задают глобальное окружение. Использовать единый Sky (HDRI как источник/основа, либо собственный sky shader), направленную палитру биомов, tonemapping и экспозицию. <code>BiomeManager.gd</code> плавно смешивает локальные параметры по весам областей (<code>Area3D</code> либо карта весов), не создавая резких переключений при пересечении границ. Локальные <code>FogVolume</code>, освещение и материалы дополняют небо: синее над Ангелами, золотистое над центром и багровое над Демонами. Один небосвод сохраняет направленность этих цветов; не заменять его целиком при каждом входе в биом.</p>
+<div aria-label="Таблица 3" class="table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr id="block-31">
+<th>Эффект</th>
+<th>Реализация / правило</th>
+</tr>
+</thead>
+<tbody>
+<tr id="block-32">
+<td>Глобальное освещение</td>
+<td>SDFGI как кандидат динамического GI; сравнить с запечёнными решениями там, где окружение статично, выбрать по измерениям</td>
+</tr>
+<tr id="block-33">
+<td>Объёмная дымка</td>
+<td>Volumetric Fog и локальные FogVolume; ограничить дальность и разрешение в пресетах</td>
+</tr>
+<tr id="block-34">
+<td>Контактные тени</td>
+<td>SSAO, корректные тени солнца и ограниченное число локальных теней</td>
+</tr>
+<tr id="block-35">
+<td>Отражения</td>
+<td>SSR для видимых экранных поверхностей; ReflectionProbe или упрощённые отражения как дополнение/альтернатива</td>
+</tr>
+<tr id="block-36">
+<td>Свечение</td>
+<td>Emission + Glow; при необходимости реальные локальные OmniLight3D, поскольку emission сам по себе не гарантирует освещение соседней геометрии</td>
+</tr>
+<tr id="block-37">
+<td>Вода, лава, ветер</td>
+<td>Spatial-шейдеры, единые параметры ветра, анимация материалов и масштабируемая детализация</td>
+</tr>
+<tr id="block-38">
+<td>Боевые VFX</td>
+<td>GPUParticles3D, ShaderMaterial, AnimationPlayer, Tween, Decal, RibbonTrailMesh, OmniLight3D; пул повторяющихся эффектов</td>
+</tr>
+</tbody>
+</table></div>
+<p id="block-39">Постобработка и динамический свет не должны скрывать телеграфы, менять правила видимости или воздействовать на сервер. Параметры света и тумана вынести в ресурсы биомов; профили качества Low/Medium/High (названия предварительные), независимые настройки тумана, теней, отражений, частиц и растительности. Графические пресеты меняют только представление, не силу героя и не доступную информацию.</p>
+<h3 id="s-7-4">7.4. Оптимизация как часть архитектуры, а не финальный ремонт</h3>
+<div aria-label="Таблица 4" class="table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr id="block-40">
+<th>Технология</th>
+<th>Производственное применение</th>
+</tr>
+</thead>
+<tbody>
+<tr id="block-41">
+<td>LOD</td>
+<td>Упрощение моделей деревьев, скал, руин и декора вдали; импортные или подготовленные уровни</td>
+</tr>
+<tr id="block-42">
+<td>HLOD</td>
+<td>Дальние упрощённые группы объектов; подготовленные меши и visibility ranges, не обязательный отдельный аддон</td>
+</tr>
+<tr id="block-43">
+<td>MultiMeshInstance3D</td>
+<td>Инстансинг по виду материала и сектору; не один гигантский MultiMesh на всю карту</td>
+</tr>
+<tr id="block-44">
+<td>Impostors</td>
+<td>Дальние деревья и отдельные крупные формы, без изменения значимых препятствий</td>
+</tr>
+<tr id="block-45">
+<td>Frustum / occlusion culling</td>
+<td>Отсечение вне камеры и за крупными препятствиями; проверять стоимость и эффект в лесу</td>
+</tr>
+<tr id="block-46">
+<td>Visibility ranges</td>
+<td>Настраиваемые дистанции и плавные переходы для декора, эффектов и моделей</td>
+</tr>
+<tr id="block-47">
+<td>Секторная загрузка</td>
+<td>Асинхронная подгрузка клиентского декора при необходимости, предзагрузка соседних секторов, отсутствие скачков времени кадра; серверная логика независима</td>
+</tr>
+<tr id="block-48">
+<td>Текстуры</td>
+<td>Mipmaps, VRAM-компрессия, общие материалы, разрешение по важности объекта</td>
+</tr>
+<tr id="block-49">
+<td>FSR / масштаб рендера</td>
+<td>Опциональное масштабирование при поддержке выбранной версии и оборудования; интерфейс остаётся читаемым</td>
+</tr>
+<tr id="block-50">
+<td>Тени, GI, туман</td>
+<td>Ограниченные дальности/качество, бюджет локальных источников и частиц; сравнение CPU/GPU затрат</td>
+</tr>
+<tr id="block-51">
+<td>Навигация и физика</td>
+<td>Предварительный bake, стабильные простые коллизии, разнесение визуальной и физической геометрии, бюджет запросов пути</td>
+</tr>
+<tr id="block-52">
+<td>NPC и VFX</td>
+<td>Разнесение частоты некритичных обновлений, повторное использование узлов, отсутствие лишних аллокаций и эффектов вне экрана</td>
+</tr>
+</tbody>
+</table></div>
+<p id="block-53">Не отключать произвольно серверные коллизии, LOS-препятствия, активные объективы и значимое состояние NPC. Визуальный LOD, исчезновение частиц и выгрузка декоративного сектора не должны открывать скрытого противника. Для любых оптимизаций, меняющих симуляцию, требуются тесты эквивалентности игровых результатов. Сервер не загружает клиентские тяжёлые VFX и декоративные материалы, где это возможно. Внешние LLM не используются.</p>
+<p id="block-54">Техническая цель: GTX1060/Ryzen5 1600, 1080p medium, 60 FPS (бюджет кадра около 16,7 мс), не измеренный результат. High — художественная цель с отдельным профилем, не обещание той же частоты кадров на указанном железе. С первого этапа измерять CPU/GPU frame time, пики кадра при перемещении, память RAM/VRAM, draw calls, количество объектов и сетевой/серверный тик. Контрольные маршруты — густые леса обеих фракций, центральный Фонтан, лава и Разлом, переходы биомов и массовый бой 10 героев + NPC + VFX. Фиксировать настройки, железо, версию и результаты каждого замера; сравнивать с предыдущим этапом. Не обещать размер билда или FPS без замеров. Headless сервер необходим для будущего рейтинга.</p>
+<p id="block-55">Документация Godot: <a href="https://docs.godotengine.org/en/stable/tutorials/physics/large_world_coordinates.html">https://docs.godotengine.org/en/stable/tutorials/physics/large_world_coordinates.html</a> ; <a href="https://docs.godotengine.org/en/stable/tutorials/navigation/navigation_using_navigationmeshes.html">https://docs.godotengine.org/en/stable/tutorials/navigation/navigation_using_navigationmeshes.html</a> ; <a href="https://docs.godotengine.org/en/stable/tutorials/networking/high_level_multiplayer.html">https://docs.godotengine.org/en/stable/tutorials/networking/high_level_multiplayer.html</a> ; <a href="https://docs.godotengine.org/en/stable/tutorials/export/exporting_for_dedicated_servers.html">https://docs.godotengine.org/en/stable/tutorials/export/exporting_for_dedicated_servers.html</a> .</p>
+<nav class="page-nav"><a href="../pages/ch-06.html">← 6. Туман, искусство, UI</a><a href="../pages/ch-08.html">8. Производство и проверка →</a></nav></article><nav class="toc" aria-label="Оглавление страницы"><h2>На этой странице</h2><a href="#s-7-1" class="indent">7.1. Полная карта с первого этапа</a><a href="#s-7-2" class="indent">7.2. Графический стек и источники ресурсов</a><a href="#s-7-3" class="indent">7.3. Освещение, биомы и эффекты</a><a href="#s-7-4" class="indent">7.4. Оптимизация как часть архитектуры, а не финальный ремонт</a></nav></div><footer class="footer">Пантеон: Воля Повелителей · профиль pantheon-1.0 · <a href="../source/master-book.md">Исходная книга</a> · <a href="../coverage.html">Проверка полноты</a></footer></main></div><dialog class="search-dialog" id="search-dialog" aria-label="Поиск"><div class="search-head"><input id="global-query" type="search" aria-label="Поиск по всей книге" placeholder="Герой, правило, способность, ID…" autocomplete="off"><button id="search-close" aria-label="Закрыть">✕</button></div><div id="search-results" class="search-results" aria-live="polite"></div></dialog><script src="../assets/js/search-index.js"></script><script src="../assets/js/map-data.js"></script><script src="../assets/js/site.js"></script></body></html>

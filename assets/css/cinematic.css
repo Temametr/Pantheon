@@ -1,6 +1,6 @@
 
 /* Pantheon VI — living chronicles. Photographic atmosphere, layered light and graceful reading. */
-body.cinematic {
+body.cinematic,body.cinematic.light {
  --gold:#be985c;--gold-light:#f2d6a1;--ink:#232939;--photo:url("https://images.pexels.com/photos/4147169/pexels-photo-4147169.jpeg?auto=compress&cs=tinysrgb&w=1800");--art:url("../img/edge-of-worlds.svg");
  --display: "Cormorant Garamond", Georgia, "Times New Roman",serif;--pan-x:0px;--pan-y:0px;--parallax:0px;
  --bg:#f5f0e7;--panel:#fffdf5;--panel2:#eee7db;--line:#dcd2c1;--text:#292b35;--muted:#5f5b58;--accent:#805c32;--cyan:#76542f;--button:#523b28;--button-text:#fff8eb;--glass:rgba(255,252,243,.91);--canvas:#f5f0e7;--shadow:0 12px 44px #372c2210;
@@ -71,7 +71,7 @@ body.cinematic.dark{--bg:#10151d;--panel:#1b222c;--panel2:#252c36;--line:#41434a
 @keyframes chronicle-out{to{opacity:0;transform:scale(1.012)}}
 @keyframes chronicle-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 @media(max-width:850px){
- body.cinematic{--photo:url("https://images.pexels.com/photos/4147169/pexels-photo-4147169.jpeg?auto=compress&cs=tinysrgb&w=960")}
+ body.cinematic,body.cinematic.light{--photo:url("https://images.pexels.com/photos/4147169/pexels-photo-4147169.jpeg?auto=compress&cs=tinysrgb&w=960")}
  .cinematic .brand{font-size:15px;letter-spacing:.065em}.cinematic .portal-stage{min-height:0;padding:14px 11px;border-radius:27px}.cinematic .portal-landscape{inset:-25px -25px auto;height:600px;background-position:center,52% center,center;mask-image:linear-gradient(#000 0%,#000 71%,transparent 100%);-webkit-mask-image:linear-gradient(#000 0%,#000 71%,transparent 100%);will-change:auto}
  .cinematic .portal-intro{margin:45px auto 0;padding:0 3px 10px}.cinematic .portal-intro h1{font-size:clamp(56px,14vw,90px);margin:20px 0;letter-spacing:-.05em}.cinematic .portal-intro h1 span{font-size:clamp(27px,7.1vw,42px);letter-spacing:-.025em}.cinematic .portal-overline{font-size:9px;letter-spacing:.13em}.cinematic .portal-intro p{font-size:15px;line-height:1.6;max-width:31ch}.cinematic .portal-primary{min-height:48px;font-size:13px}
  .cinematic .portal-bottom{padding-top:96px;gap:11px}.cinematic .portal-paper,.cinematic .portal-world{padding:18px;border-radius:21px}.cinematic .portal-paper h2,.cinematic .portal-world h2{font-size:29px}.cinematic .fx-sigil{width:100%;top:5%;opacity:.18}.cinematic .fx-mist{filter:blur(10px)}.cinematic .fx-mist.second{display:none}.cinematic .fx-rays{opacity:.25}.cinematic .story-heading h1{font-size:clamp(42px,10vw,58px);overflow-wrap:anywhere}.cinematic .story-lead{font-size:24px}.cinematic .story-chapter>p,.cinematic .story-hero-intro>p{font-size:17px;line-height:1.78}.cinematic .story-chapter h2{font-size:32px}.cinematic .story-quote{font-size:26px}.cinematic .portal-home .atlas-feature h3{font-size:34px}.cinematic .hero-card strong{font-size:24px}
@@ -80,3 +80,6 @@ body.cinematic.dark{--bg:#10151d;--panel:#1b222c;--panel2:#252c36;--line:#41434a
 .cinematic.fx-off .cinematic-fx{display:none}.cinematic.fx-off .portal-landscape{transform:none;transition:none}.cinematic.fx-off .portal-primary:after{animation:none;display:none}
 @media(prefers-reduced-motion:reduce){.cinematic .cinematic-fx{display:none}.cinematic .portal-landscape{transform:none;transition:none}.cinematic .portal-primary:after{display:none}.cinematic .main,.cinematic .portal-intro,.cinematic .chronicle-reveal,:root::view-transition-old(root),:root::view-transition-new(root){animation:none!important}.cinematic .chronicle-curtain{display:none}}
 @media print{.cinematic .cinematic-fx,.cinematic .chronicle-scenery,.cinematic .chronicle-progress,.cinematic .chronicle-credit,.cinematic .chronicle-curtain{display:none!important}.cinematic .story-chapter>p{color:#000}.cinematic .portal-landscape{display:none}.cinematic .portal-stage{background:white;color:#000}.cinematic .portal-intro h1,.cinematic .portal-intro h1 span,.cinematic .portal-intro p{color:#000;text-shadow:none}}
+
+.cinematic .cinematic-fx.fx-idle *{animation-play-state:paused!important}
+.cinematic.fx-off .chronicle-reveal{animation:none}

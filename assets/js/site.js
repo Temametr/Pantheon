@@ -59,3 +59,12 @@ new MutationObserver(()=>{syncMenu();syncTheme()}).observe(document.body,{attrib
 (()=>{const f=document.getElementById('faction');if(f){if(location.hash==='#angels')f.value='Ангелы';if(location.hash==='#demons')f.value='Демоны';f.dispatchEvent(new Event('change'));}})();
 /* Load the independent visual engine. Core Chronicles logic is unchanged. */
 (()=>{document.body.classList.add('cinematic');const script=document.createElement('script');script.src=(document.body.dataset.root||'')+'assets/js/cinematic.js?v=6';script.async=true;document.head.append(script)})();
+
+/* Chronicles localization: static translations, no external translation service. */
+(()=>{
+ const root=document.body.dataset.root||'';
+ const load=name=>new Promise((resolve,reject)=>{const script=document.createElement('script');script.src=root+'assets/js/'+name+'.js?v=7';script.async=true;script.onload=resolve;script.onerror=reject;document.head.append(script)});
+ let lang=new URL(location.href).searchParams.get('lang');if(!['ru','en','uk'].includes(lang)){try{lang=localStorage.getItem('pantheon-language')}catch{}}
+ const dictionaries=lang==='en'||lang==='uk'?Promise.all(['i18n-common','i18n-heroes-a','i18n-heroes-b'].map(load)):Promise.resolve();
+ dictionaries.catch(()=>console.warn('Pantheon: language pack unavailable')).then(()=>load('i18n')).catch(()=>console.warn('Pantheon: language switch unavailable'));
+})();

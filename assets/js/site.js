@@ -57,3 +57,5 @@ new MutationObserver(()=>{syncMenu();syncTheme()}).observe(document.body,{attrib
 })();
 
 (()=>{const f=document.getElementById('faction');if(f){if(location.hash==='#angels')f.value='Ангелы';if(location.hash==='#demons')f.value='Демоны';f.dispatchEvent(new Event('change'));}})();
+/* Load the independent visual engine. Core Chronicles logic is unchanged. */
+(()=>{document.body.classList.add('cinematic');const script=document.createElement('script');script.src=(document.body.dataset.root||'')+'assets/js/cinematic.js?v=6';script.async=true;document.head.append(script)})();

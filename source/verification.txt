@@ -1,1 +1,0 @@
-PASS: 61 HTML pages, 4828 local references, 1291 search anchors, exact source reconstruction, 20 hero cards.
